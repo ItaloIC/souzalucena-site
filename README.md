@@ -22,13 +22,13 @@ Site institucional de escritório de advocacia sediado em Recife/PE, com foco em
 ├── aviso-legal.html
 ├── sitemap.xml                 # Indexação Google
 ├── robots.txt                  # Diretrizes para crawlers
-├── favicon.png                 # Ícone do site
-├── preview.jpg                 # OG Image para compartilhamento
+├── CNAME                       # Domínio customizado (GitHub Pages)
+├── favicon.ico                 # Ícone do site (aba do navegador)
+├── favicon_180x180.png         # Ícone para iOS (apple-touch-icon)
+├── preview.png                 # OG Image para compartilhamento
 ├── dyanalucena.jpeg            # Foto Dra. Dyanna Lucena
 ├── anaclaudia.jpeg             # Foto Dra. Ana Cláudia Souza
-├── camilarocha.jpeg            # Foto Dra. Camila Rocha
-├── lainecaram.jpeg             # Foto Dra. Laine Caram
-└── crislayne.jpeg              # Foto Dra. Crislayne Barreto
+└── camilarocha.jpeg            # Foto Dra. Camila Rocha
 ```
 
 ---
@@ -38,7 +38,7 @@ Site institucional de escritório de advocacia sediado em Recife/PE, com foco em
 | Seção | Descrição |
 |---|---|
 | **Hero** | Apresentação principal com CTAs |
-| **Sobre** | História do escritório e estatísticas animadas |
+| **Sobre** | História do escritório e indicadores |
 | **Áreas de Atuação** | 6 especialidades jurídicas |
 | **Diferenciais** | Valores e diferenciais do escritório |
 | **Nossa Equipe** | Sócias-fundadoras e advogadas associadas |
@@ -64,7 +64,6 @@ Site institucional de escritório de advocacia sediado em Recife/PE, com foco em
 - Tipografia: Cormorant Garamond (títulos) + DM Sans (corpo)
 - Animações de scroll reveal via IntersectionObserver
 - Layout responsivo (mobile-first)
-- Contador animado nos indicadores da seção Sobre
 
 ---
 
@@ -90,7 +89,7 @@ Para atualizar o site, basta fazer commit das alterações na branch `main` — 
 
 ## 📍 Contato do Escritório
 
-- 📍 Rua da Hora, nº 179 — Espinheiro, Recife/PE — Edifício MFC Corporate
+- 📍 Rua Sete de Setembro, nº 42, Sala 805 — Boa Vista, Recife/PE — Edifício Independência
 - 📷 [@souzalucena.adv](https://www.instagram.com/souzalucena.adv)
 - 🔗 [souzalucena.com.br](https://souzalucena.com.br)
 
