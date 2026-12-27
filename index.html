@@ -695,9 +695,12 @@ line-height:1.9;
   gap: 80px;
 }
 
-/* Associadas: 3 colunas lado a lado */
+/* Equipe jurídica: 1 coluna centralizada */
 .equipe-cards--associadas {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
   gap: 50px;
 }
 
@@ -706,15 +709,6 @@ line-height:1.9;
     grid-template-columns: 1fr;
     max-width: 320px;
     gap: 50px;
-  }
-  .equipe-cards--associadas {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 580px) {
-  .equipe-cards--associadas {
-    grid-template-columns: 1fr;
   }
 }
 
@@ -1385,7 +1379,7 @@ line-height:1.8;
     <div class="area-box reveal">
       <span class="area-number">02</span>
       <span class="area-icon">🛡️</span>
-      <h3>Empresas da Àrea de Saúde</h3>
+      <h3>Empresas da Área de Saúde</h3>
       <p>Assessoria jurídica para clínicas e hospitais, com blindagem trabalhista e segurança jurídica.</p>
     </div>
     <div class="area-box reveal">
@@ -1483,7 +1477,7 @@ line-height:1.8;
           <div class="membro-foto-ring"></div>
           <img src="anaclaudia.jpeg" alt="Dra. Ana Cláudia Souza" class="membro-foto">
         </div>
-        <p class="membro-nome">Dra. Ana Claudia Souza</p>
+        <p class="membro-nome">Dra. Ana Cláudia Souza</p>
         <p class="membro-oab">OAB/PE 54.152</p>
         <div class="membro-divider"></div>
         <p class="membro-cargo">
@@ -1495,7 +1489,7 @@ line-height:1.8;
 
     <!-- EQUIPE JURÍDICA -->
     <div class="equipe-section-label reveal" style="margin-top: 70px;">
-      <span>EQUIPE JURÌDICA</span>
+      <span>EQUIPE JURÍDICA</span>
     </div>
     <div class="equipe-cards equipe-cards--associadas">
       <div class="membro reveal">
@@ -1510,36 +1504,6 @@ line-height:1.8;
         <p class="membro-cargo">
           <strong>Advogada</strong><br>
           Especialista em Direito Previdenciário<br>e Direito à Família
-        </p>
-      </div>
-
-      <div class="membro reveal">
-        <div class="membro-foto-wrap">
-          <div class="membro-foto-ring-outer"></div>
-          <div class="membro-foto-ring"></div>
-          <img src="lainecaram.jpeg" alt="Dra. Laine Caram" class="membro-foto">
-        </div>
-        <p class="membro-nome">Dra. Laine Caram</p>
-        <p class="membro-oab">OAB/SP 355.988</p>
-        <div class="membro-divider"></div>
-        <p class="membro-cargo">
-          <strong>Advogada</strong><br>
-          Especialista em Direito à Saúde
-        </p>
-      </div>
-
-      <div class="membro reveal">
-        <div class="membro-foto-wrap">
-          <div class="membro-foto-ring-outer"></div>
-          <div class="membro-foto-ring"></div>
-          <img src="crislayne.jpeg" alt="Dra. Crislayne Barreto" class="membro-foto">
-        </div>
-        <p class="membro-nome">Dra. Crislayne Barreto</p>
-        <p class="membro-oab">OAB/PE 66.560</p>
-        <div class="membro-divider"></div>
-        <p class="membro-cargo">
-          <strong>Advogada</strong><br>
-          Especialista em Direito do Trabalho
         </p>
       </div>
     </div>
@@ -1858,17 +1822,18 @@ left:20px;
     gap: 80px;
   }
   
-  /* Associadas: 3 colunas — sem max-width para usar o container todo */
+  /* Equipe jurídica: 1 coluna centralizada */
   .equipe-cards--associadas {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
     gap: 50px;
-    max-width: 100%;
   }
-  
+
   @media (max-width: 768px) {
-    .equipe-cards--socias,
-    .equipe-cards--associadas {
+    .equipe-cards--socias {
       grid-template-columns: 1fr;
       gap: 50px;
       max-width: 100%;
